@@ -1,0 +1,6 @@
+streamlit>=1.50
+requests
+pandas
+plotly
+python-dotenv
+google-genai

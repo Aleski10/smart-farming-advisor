@@ -1,0 +1,23 @@
+# Replace the @usernames with each member's GitHub username, then remove the leading # on each line.
+# GitHub will then automatically ask the right owner to review changes to their files.
+#
+# modules/weather_client.py          @member1
+# modules/crop.py                    odutayoolayinka16-ship-it
+# modules/planting_advisor.py        odutayoolayinka16-ship-it
+# modules/weather_alerts.py          @member3
+# modules/planting_calendar.py       @member3
+# modules/farm_storage.py            @member4
+# modules/farm_log_store.py          @member4
+# utils/validators.py                @member4
+# modules/ai_advisor.py              @member5
+# ui/theme.py                        @member6
+# ui/components.py                   @member6
+# ui/analysis.py                     @member6
+# ui/charts.py                       @member6
+# ui/page_dashboard.py               @member6
+# ui/page_weather.py                 @member6
+# ui/page_crops.py                   @member6
+# ui/farms.py                        @member7
+# ui/sidebar.py                      @member7
+# ui/page_farms.py                   @member7
+# ui/page_ai.py                      @member7
