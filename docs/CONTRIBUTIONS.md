@@ -35,7 +35,7 @@ Files owned: `modules/farm_storage.py`, `modules/farm_log_store.py`, `utils/vali
 |---|---|---|---|
 | | | | |
 
-## Member 5: ________ (GitHub: @____) Part 5: AI integration
+## Member 5: Lasisi Boluwatife (GitHub: @nottife007) Part 5: AI integration
 Files owned: `modules/ai_advisor.py`, `tests/test_ai_advisor.py`
 
 | Date | Pull request | What I did | How I tested it |
