@@ -83,7 +83,8 @@ IMPORTANT:
             if not response.text:
                 raise RuntimeError("The AI service returned an empty answer.")
             return response.text
-
+        except RuntimeError:
+            raise
         except Exception as error:
             print("Gemini API error:", error)
             raise RuntimeError(
