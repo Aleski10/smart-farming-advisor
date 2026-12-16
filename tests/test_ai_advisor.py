@@ -42,6 +42,11 @@ class AIAdvisorTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             advisor.generate_explanation(get_crop("maize"), {"hourly": {}}, [])
 
-
+    def test_empty_reply_keeps_its_own_message(self):
+        advisor = self.make_advisor()
+        advisor.client.models.generate_content.return_value = MagicMock(text="")
+        with self.assertRaises(RuntimeError) as context:
+            advisor.generate_explanation(get_crop("maize"), fake_weather(), ["advice"])
+        self.assertIn("empty", str(context.exception))
 if __name__ == "__main__":
     unittest.main()
